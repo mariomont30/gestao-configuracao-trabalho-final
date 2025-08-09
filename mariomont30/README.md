@@ -10,9 +10,16 @@
 | USER: | Usuário principal da aplicação. | 
 | TOKEN: | Chave de acesso para a aplicação. |
 
+## Imagens 
+
+![Histórico de Commits do Repositório](./Log.png)
+
 ## Últimas Alterações 
 
 - Documenta variáveis de ambiente no README.md 
+
+
+
 
 
 
