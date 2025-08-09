@@ -10,5 +10,9 @@
 | USER: | Usuário principal da aplicação. | 
 | TOKEN: | Chave de acesso para a aplicação. |
 
+## Últimas Alterações 
+
+- Documenta variáveis de ambiente no README.md 
+
 
 
